@@ -32,7 +32,7 @@ export const resources: Resource[] = [
     },
     {
         name: 'Iconic',
-        description: 'Free, “do wtf you want with” pixel-perfect icons. New icons added every week',
+        description: 'Free, â€œdo wtf you want withâ€ pixel-perfect icons. New icons added every week',
         categories: ['Icon'],
         url: 'https://iconic.app',
     },
@@ -57,7 +57,7 @@ export const resources: Resource[] = [
     {
         name: 'IconKing',
         description:
-            'Free browser-based Lottie animation previewer, color editor, and .json ↔ .lottie format converter. 100% client-side — no upload, no account needed.',
+            'Free browser-based Lottie animation previewer, color editor, and .json â†” .lottie format converter. 100% client-side â€” no upload, no account needed.',
         categories: ['Animation', 'Design'],
         url: 'https://iconking.net',
         keywords: ['lottie', 'lottie animation', 'dotlottie', 'animation preview', 'lottie converter', 'lottie editor'],
@@ -139,10 +139,19 @@ export const resources: Resource[] = [
         ],
     },
     {
-        name: 'Icônes',
+        name: 'IcÃ´nes',
         description: 'Icon Explorer with Instant searching, powered by Iconify',
         categories: ['Icon'],
         url: 'https://icones.netlify.app/',
+    },
+    {
+    {
+        name: 'iKawn Mirror SDK',
+        description:
+            'Browser, iOS and Android SDKs for adding live virtual try-on to apps and stores. An alternative to Decart and AnyWear.studio.',
+        categories: ['AI', 'Video', 'Image'],
+        url: 'https://platform.ikawn.com',
+        keywords: ['virtual try-on', 'sdk', 'javascript', 'swift', 'kotlin', 'react', 'ecommerce'],
     },
     {
         name: 'Illos',
